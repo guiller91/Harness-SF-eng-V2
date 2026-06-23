@@ -1,0 +1,22 @@
+# --- Salesforce / SFDX ---
+.sfdx/
+.sf/
+.localdevserver/
+deploy-options.json
+**/__tests__/**/jest.config.js
+*.tmp
+
+# --- Node / LWC Jest ---
+node_modules/
+coverage/
+.npm/
+
+# --- Harness: artefactos de verificación (regenerables) ---
+test-results/
+analyzer-results.json
+*.log
+
+# --- Editor / SO ---
+.vscode/
+.idea/
+.DS_Store

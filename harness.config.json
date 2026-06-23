@@ -1,0 +1,19 @@
+{
+  "project": "CHANGE_ME",
+  "orgModel": "scratch",
+  "devHubAlias": "DevHub",
+  "targetOrgAlias": "harness-dev",
+  "scratchDefFile": "config/project-scratch-def.json",
+  "scratchDurationDays": 7,
+  "sourcePath": "force-app",
+  "coverageGate": 85,
+  "coverageScope": "per-class",
+  "deliveryMode": "source-deploy",
+  "analyzer": {
+    "plugin": "@salesforce/plugin-code-analyzer",
+    "configFile": "code-analyzer.yml",
+    "ruleSelector": "Recommended",
+    "severityThreshold": 3
+  },
+  "notes": "orgModel: scratch | sandbox. severityThreshold sigue la escala 1(Critical)-5(Low) de Code Analyzer v5: falla si hay violaciones de severidad <= este valor. VERIFICAR la escala exacta con 'sf code-analyzer rules --help'."
+}
